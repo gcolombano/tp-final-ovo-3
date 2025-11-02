@@ -1,0 +1,398 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #222;
+}
+
+/* ----- HEADER ----- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    border-bottom: 1px solid #ddd;
+    color: #1E2D7D;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #1E2D7D;
+}
+
+.logo img {
+    height: 60px;
+    color: #1E2D7D;
+}
+
+.logo .title h4 {
+    font-weight: 700;
+    color: #1e3a8a;
+}
+
+.logo .title p {
+    font-weight: 600;
+    color: #1E2D7D;
+}
+
+.logo .title span {
+    font-size: 12px;
+color: #1E2D7D;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3b3b98;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #1e3a8a;
+}
+
+/* ----- HERO ----- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f6f6f6;
+  padding: 100px 10%;
+  gap: 40px;
+}
+
+.hero-content {
+  flex: 1;
+  text-align: left;
+}
+
+.hero-content h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333366; /* azul institucional */
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background-color: #333366;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #4a4ab5;
+}
+
+/* Imagen */
+.hero-image {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-image img {
+  width: 80%;
+  max-width: 400px;
+  height: auto;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.15));
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-content {
+     font-size: 2rem;
+  font-weight: 700;
+  color: #333366; /* azul institucional */
+  margin-bottom: 30px;
+  }
+
+  .hero-image img {
+    width: 60%;
+    margin-top: 30px;
+  }
+}
+
+/* ----- CARDS ----- */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Usamos 280px para uniformizar */
+    gap: 30px;
+    padding: 60px 10%; /* Usamos 10% para uniformizar con otras secciones */
+    background-color: #f6f6f6; /* Fondo más claro para distinguirse */
+    align-items: stretch; /* Asegura que todas las tarjetas tengan la misma altura */
+}
+
+.card {
+    background-color: #1E2D7D;
+    padding: 30px;
+    border-radius: 8px;
+    
+    /* CAMBIO CLAVE: Sombra más sutil y sin borde superior */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    
+    /* NUEVO: Línea azul institucional en el borde INFERIOR para diferenciarlas */
+    border-bottom: 4px solid #5B8BF7; 
+    border-top: none; /* Asegura que no haya otro borde arriba */
+    
+    /* Transición suave al pasar el ratón */
+    transition: transform 0.2s ease, box-shadow 0.2s ease; 
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card h2 {
+    /* Usamos el color institucional */
+    color: white; 
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.card p, .card ul {
+    /* Espaciado de contenido */
+    margin-bottom: 15px;
+    color: white;
+    line-height: 1.6;
+}
+
+.card ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+.card a { /* Estilo para el "Leer más" */
+    color: #5B8BF7; /* Azul más vibrante */
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block; /* Permite control de margen */
+    margin-top: 10px;
+}
+
+.card a:hover {
+    text-decoration: underline;
+    color: #1e3a8a;
+}
+
+/* ----- FOOTER ----- */
+footer {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer .info {
+    margin-bottom: 20px;
+}
+
+footer .ucc {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+footer .bottom {
+    font-size: 12px;
+    color: #cfd8ff;
+}
+
+/* ---------- Banner ---------- */
+.banner {
+  background-color: #5B8BF7; /* azul claro */
+  color: white; /* azul institucional */
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ---------- Contenido principal ---------- */
+.contenedor {
+  background-color: #EAF0FF;
+  padding: 60px 10%;
+}
+
+.tarjetas {
+  /* **CAMBIO CLAVE: Usar columnas para el efecto masonry** */
+  column-count: 3; 
+  column-gap: 30px;
+  padding: 0; /* Asegura que no haya padding innecesario */
+  /* Se eliminan las propiedades de grid */
+}
+
+.tarjeta {
+  background-color: #fff;
+  border-top: 4px solid #1E2D7D;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  padding: 30px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  
+  /* **NUEVAS PROPIEDADES:** */
+  break-inside: avoid; /* Evita que una tarjeta se divida entre columnas */
+  margin-top: 30px;
+  width: 100%; /* Ocupa el ancho completo de su columna */
+}
+
+.tarjeta h3 {
+  color: #1E2D7D;
+  font-size: 1.2rem;
+  margin-bottom: 20px; /* Aumentado ligeramente para separar del contenido */
+}
+
+.tarjeta p, .tarjeta li {
+  color: #333;
+  line-height: 1.6;
+}
+
+.tarjeta ul {
+  /* Margen superior e inferior para separar la lista de otros elementos */
+  margin: 15px 0 15px 20px; 
+  padding: 0;
+  list-style: disc;
+}
+
+.tarjeta ul li {
+  /* Espacio entre cada punto de la lista */
+  margin-bottom: 8px; 
+}
+
+/* Espacio vertical para párrafos */
+.tarjeta p {
+  margin: 8px 0; 
+}
+
+/* Espacio para subtítulos (como "Beneficio de bonificación" o "Documentación obligatoria") */
+.tarjeta h4, 
+.tarjeta h5 {
+  margin: 20px 0 10px 0; /* Más espacio arriba y un poco abajo */
+  color: #1E2D7D; 
+  font-weight: 700;
+}
+
+/* 1. Contenedor Responsivo para la Tabla (Evita Desborde) */
+.tabla-responsiva {
+    /* Esto asegura que si la tabla es más ancha que el contenedor, aparecerá una barra de scroll horizontal */
+    overflow-x: auto; 
+    margin: 20px 0;
+}
+
+/* 2. Estilo de la Tabla (Mejora de Legibilidad y Espacio) */
+.tabla-especializacion {
+    width: 100%; /* La tabla intenta ocupar el 100% del contenedor */
+    min-width: 350px; /* EVITA que la tabla se comprima demasiado en tarjetas muy estrechas */
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    text-align: left;
+}
+
+/* Encabezados de la tabla */
+.tabla-especializacion th {
+    background-color: #EAF0FF;
+    color: #1E2D7D;
+    padding: 10px 8px; /* Reducimos el padding para ahorrar espacio */
+    text-align: left;
+    border-bottom: 2px solid #1E2D7D;
+    font-weight: 600;
+    /* CRUCIAL: Forzamos a que el texto pueda dividirse en varias líneas */
+    word-break: break-word; 
+    white-space: normal;
+}
+
+/* Celdas del cuerpo de la tabla */
+.tabla-especializacion td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+/* Estilo general de la tabla */
+.tabla-aportes {
+    width: 100%; 
+    min-width: 450px; /* Asegura un ancho mínimo para que los números no se amontonen */
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    text-align: right; /* Alineamos los números a la derecha para mejor legibilidad */
+}
+
+/* Encabezados de la tabla */
+.tabla-aportes th {
+    background-color: #EAF0FF; 
+    color: #1E2D7D; 
+    padding: 8px;
+    border-bottom: 2px solid #1E2D7D; 
+    font-weight: 600;
+    text-align: right;
+    
+    /* El primer encabezado (Año de Ejercicio) lo alineamos a la izquierda */
+    &:first-child {
+        text-align: left;
+    }
+}
+
+/* Celdas del cuerpo de la tabla */
+.tabla-aportes td {
+    padding: 6px 8px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+/* Estilo para la primera columna del cuerpo (Año de Ejercicio) */
+.tabla-aportes tbody td:first-child {
+    text-align: left;
+    font-weight: 500;
+}
+
+/* Estilo para filas impares (opcional, mejora la lectura) */
+.tabla-aportes tbody tr:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+
+/* ... (otros estilos de .tarjeta) ... */
+
+/* **MEDIA QUERIES PARA RESPONSIVE** */
+@media (max-width: 1200px) {
+  .tarjetas {
+    column-count: 2; 
+  }
+}
+
+@media (max-width: 650px) {
+  .tarjetas {
+    column-count: 1; 
+    column-gap: 0;
+  }
+}
+/* ---------- Footer ---------- */
+footer {
+  background-color: #1E2D7D;
+  color: white;
+  text-align: center;
+  padding: 30px 10%;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
